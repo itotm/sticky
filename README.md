@@ -28,7 +28,7 @@ Without weak dependencies, because `xapps` recommends `inxi`, which pulls in per
 To build the RPM in a Fedora container with podman:
 
 ```
-packaging/build-rpm.sh [fedora release]   # default: 44, output in dist/
+packaging/build-rpm.sh [fedora release]   # default: 45, output in dist/
 ```
 
 ## Install on Debian 13
