@@ -1,3 +1,10 @@
+sticky (1.33+kde5) trixie; urgency=medium
+
+  * Reply to the D-Bus method calls, which kept the caller waiting until its
+    timeout
+
+ -- itotm <1804363+itotm@users.noreply.github.com>  Thu, 24 Dec 2026 17:45:05 +0100
+
 sticky (1.33+kde4) trixie; urgency=medium
 
   * Breeze icons in the note title bar and Breeze-style check boxes

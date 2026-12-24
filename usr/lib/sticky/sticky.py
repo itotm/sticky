@@ -859,6 +859,9 @@ class Application(Gtk.Application):
         elif method_name == 'ReloadNotesFromFile':
             self.reload_notes_from_file()
 
+        # Without a reply the caller waits until its timeout
+        invocation.return_value(None)
+
     def update_autostart(self, *args):
         options = {
             'autostart': GLib.Variant('b', self.settings.get_boolean('autostart')),

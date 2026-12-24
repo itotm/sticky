@@ -1,6 +1,6 @@
 Name:           sticky
 Version:        1.33
-Release:        5%{?dist}
+Release:        6%{?dist}
 Summary:        Sticky notes app with a KDE-style look
 
 License:        GPL-2.0-only AND LGPL-3.0-or-later
@@ -62,6 +62,10 @@ desktop-file-validate %{buildroot}%{_sysconfdir}/xdg/autostart/sticky.desktop
 %config(noreplace) %{_sysconfdir}/xdg/autostart/sticky.desktop
 
 %changelog
+* Thu Dec 24 2026 itotm <1804363+itotm@users.noreply.github.com> - 1.33-6
+- Reply to the D-Bus method calls, which kept the caller waiting until its
+  timeout
+
 * Tue Oct 27 2026 itotm <1804363+itotm@users.noreply.github.com> - 1.33-5
 - Breeze icons in the note title bar and Breeze-style check boxes
 - New app and tray icon in the Breeze style
